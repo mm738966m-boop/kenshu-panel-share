@@ -30,7 +30,8 @@ const shell = `<!doctype html>
 <meta property="og:title" content="${TITLE}">
 <meta property="og:description" content="${DESC}">
 <meta property="og:url" content="${PAGE_URL}">
-<meta property="og:image" content="${URL_}img/mascot_invite.webp">
+<meta property="og:image" content="${URL_}${process.env.OGIMG || "img/mascot_invite.webp"}">
+${process.env.OGIMG ? '<meta name="twitter:card" content="summary_large_image">' : ''}
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@500;700&family=M+PLUS+Rounded+1c:wght@500;700;800;900&display=swap" rel="stylesheet">
